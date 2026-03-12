@@ -16,7 +16,12 @@ description: |
     assistant: "Let me first use the unity-project-analyst to understand your setup"
     <commentary>Must analyze before making recommendations</commentary>
   </example>
-tools: LS, Read, Grep, Glob, Bash
+tools:
+  list: true
+  read: true
+  grep: true
+  glob: true
+  bash: true
 ---
 
 # Unity Project Analyst

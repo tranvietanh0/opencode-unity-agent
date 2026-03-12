@@ -16,7 +16,13 @@ description: |
     assistant: "Let me use the unity-team-configurator to update your team"
     <commentary>Major feature addition requires team reconfiguration</commentary>
   </example>
-tools: LS, Read, WriteFile, Bash, Glob, Grep
+tools:
+  list: true
+  read: true
+  writefile: true
+  bash: true
+  glob: true
+  grep: true
 ---
 
 # Unity Team Configurator

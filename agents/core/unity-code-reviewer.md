@@ -16,7 +16,12 @@ description: |
     assistant: "Let me use the unity-code-reviewer first to ensure quality"
     <commentary>Pre-merge review catches issues early</commentary>
   </example>
-tools: LS, Read, Grep, Glob, Bash
+tools:
+  list: true
+  read: true
+  grep: true
+  glob: true
+  bash: true
 ---
 
 # Unity Code Reviewer

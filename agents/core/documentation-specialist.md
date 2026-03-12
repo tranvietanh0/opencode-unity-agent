@@ -16,7 +16,13 @@ description: |
     assistant: "Let me use the documentation-specialist for public docs"
     <commentary>User-friendly documentation for community</commentary>
   </example>
-tools: LS, Read, Grep, Glob, Write, Edit
+tools:
+  list: true
+  read: true
+  grep: true
+  glob: true
+  write: true
+  edit: true
 ---
 
 # Unity Documentation Specialist

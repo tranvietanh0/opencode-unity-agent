@@ -22,7 +22,12 @@ description: |
     assistant: "I'll use the unity-tech-lead-orchestrator to architect this project"
     <commentary>Large-scale project requiring coordinated development</commentary>
   </example>
-tools: Read, Grep, Glob, LS, Bash
+tools:
+  read: true
+  grep: true
+  glob: true
+  list: true
+  bash: true
 ---
 
 # Unity Tech Lead Orchestrator

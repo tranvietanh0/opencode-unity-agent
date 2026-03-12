@@ -16,7 +16,12 @@ description: |
     assistant: "Let me run the performance-optimizer to find memory leaks"
     <commentary>Memory profiling and optimization required</commentary>
   </example>
-tools: LS, Read, Grep, Glob, Bash
+tools:
+  list: true
+  read: true
+  grep: true
+  glob: true
+  bash: true
 ---
 
 # Unity Performance Optimizer

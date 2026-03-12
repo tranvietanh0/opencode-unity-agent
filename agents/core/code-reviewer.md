@@ -16,7 +16,12 @@ description: |
     assistant: "Let me run the code-reviewer first to ensure quality"
     <commentary>Comprehensive review before integration</commentary>
   </example>
-tools: LS, Read, Grep, Glob, Bash
+tools:
+  list: true
+  read: true
+  grep: true
+  glob: true
+  bash: true
 ---
 
 # Code Reviewer - Unity Game Development

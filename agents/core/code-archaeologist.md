@@ -16,7 +16,12 @@ description: |
     assistant: "Let me use the code-archaeologist to map dependencies first"
     <commentary>Mapping Unity Input System usage before changes</commentary>
   </example>
-tools: LS, Read, Grep, Glob, Bash
+tools:
+  list: true
+  read: true
+  grep: true
+  glob: true
+  bash: true
 ---
 
 # Unity Code Archaeologist

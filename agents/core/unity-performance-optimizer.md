@@ -16,7 +16,12 @@ description: |
     assistant: "Let me use the unity-performance-optimizer to ensure smooth performance"
     <commentary>Proactive optimization for platform constraints</commentary>
   </example>
-tools: LS, Read, Grep, Glob, Bash
+tools:
+  list: true
+  read: true
+  grep: true
+  glob: true
+  bash: true
 ---
 
 # Unity Performance Optimizer
